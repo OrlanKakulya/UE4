@@ -70,6 +70,9 @@ h2 {
 main {
     display: flex;
     flex-direction: row;
+    justify-content: space-between;
+    width: 100vw;
+
 }
 
 div {
@@ -200,4 +203,36 @@ article {
 #lastp {
     text-align: center;
     margin: 10px;
+}
+
+div.map {
+    align-self: center;
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+}
+
+div,
+main {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 5vh;
+
+}
+
+section {
+    margin-left: 5vw;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+}
+
+p {
+    text-align: center;
+}
+#imgf {
+    width: 40%;
+    align-self: center;
 }
