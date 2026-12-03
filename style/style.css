@@ -2,8 +2,14 @@ html * {
     margin: 0px;
     padding: 0px;
     box-sizing: border-box;
-    inset:0;
     /* font-family: "EB Garamond", serif; */
+}
+body {
+    font-family: "Roboto", Arial, sans-serif;
+    color: #222;
+    background-color: #fff;
+    line-height: 1.5;
+    overflow-x: hidden;
 }
 body *{
     position: relative;
@@ -23,17 +29,20 @@ header {
     background-image: url(../Images/Header.jpg);
     background-repeat: no-repeat;
     background-size: cover;
-    height: 10vh;
-    width: 100vw;
+    background-position: center;
+    min-height: 14vh;
+    padding: 20px;
+    width: 100%;
     color: rgba(255, 255, 255, 0.85);
     /* mettre outline titre */
 }
 
 h1 {
     text-align: center;
-    font: 800 40px Arial;
-    -webkit-text-fill-color: rgba(255, 255, 255, 0.327);
-    -webkit-text-stroke: 1px;
+    font: 800 40px Arial, sans-serif;
+    -webkit-text-fill-color: rgba(255, 255, 255, 0.75);
+    -webkit-text-stroke: 1px rgba(0, 0, 0, 0.45);
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
 }
 
 .p1 {
@@ -73,10 +82,11 @@ h2 {
 
 main {
     display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    width: 100vw;
-
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    width: 100%;
+    padding: 24px 4vw;
 }
 
 div {
@@ -87,7 +97,7 @@ div {
 #mainTXT1 {
     display: flex;
     flex-direction: column;
-    width: 100vw;
+    width: 100%;
     padding-left: 10px;
 }
 
@@ -212,8 +222,16 @@ article {
 div.map {
     align-self: center;
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 24px;
     width: 80%;
+}
+
+div.map img {
+    max-height: 90px;
+    width: auto;
+    object-fit: contain;
 }
 
 div,
@@ -221,35 +239,60 @@ main {
     display: flex;
     justify-content: center;
     margin-bottom: 5vh;
-
 }
 
-section {
-    /* margin-left: 5vw; */
+main > section:not(#mainTXT1) {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    flex: 1 1 320px;
+    max-width: 460px;
+    padding: 20px;
+    background-color: #f7f7f7;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    color: #222;
+    text-align: center;
+}
+
+main > section:not(#mainTXT1) h2 {
+    padding-top: 10px;
+    font-size: 24px;
+}
+
+main > section:not(#mainTXT1) img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 6px;
 }
 
 footer {
     display: flex;
     flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 20px 5vw 40px;
+    text-align: center;
+}
+
+footer h2 {
+    padding-top: 20px;
+}
+
+footer p {
+    max-width: 70ch;
+    line-height: 1.6;
 }
 
 p {
     text-align: center;
 }
+
 #imgf {
-    width: 40%;
+    width: 100%;
+    max-width: 480px;
     align-self: center;
-}
-section {
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    width: 100%;
-    background-color: black;
-    
-}
-main {
-    display: flex;
-    justify-content: column;
-    width: 100%;
+    border-radius: 8px;
 }
