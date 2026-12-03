@@ -115,3 +115,4 @@ img[alt~="center"] {
 - Ajout endroit camping
 - ajout appartement
 - dernier hotel + restaurant
+- changer totalité css avec Juan
