@@ -114,3 +114,4 @@ img[alt~="center"] {
 # Ajouts de Fuad
 - Ajout endroit camping
 - ajout appartement
+- dernier hotel + restaurant
