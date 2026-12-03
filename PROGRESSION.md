@@ -107,5 +107,8 @@ img[alt~="center"] {
 - Il a ajouté une nouvelle page. Dans cette page 3 grands paragraphes : En Voiture, En Train En Bus.
 - Il a aussi ajouté une photo de google map sur le point de destination par rapport a genève.
 - Aussi une Introduction.
-- Différants hotels
-- 
+- 1er hotel
+- 2e Hotel (images comprises)
+
+---
+# Ajouts de Fuad
